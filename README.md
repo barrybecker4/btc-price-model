@@ -7,6 +7,12 @@ Single-page React app that runs a **monthly simulation** of Bitcoin price, liqui
 - [React](https://react.dev/) 19 · [Vite](https://vite.dev/) 8
 - Charts: [Recharts](https://recharts.org/) (`LineChart`, `AreaChart`, reference lines for halvings and “supply shock”)
 
+## Live site
+
+Published at **https://barrybecker4.github.io/btc-price-model/**.
+
+To publish (or refresh) that site: once, open **Settings → Pages** and set Source to **GitHub Actions**. After that, open **Actions → "Publish the website" → Run workflow**. The workflow only runs when you trigger it manually.
+
 ## Run locally
 
 ```bash
